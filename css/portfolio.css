@@ -1,0 +1,234 @@
+body{
+    background-color: rgb(18, 16, 16);
+}
+.navbar-brand{
+    font-size: 40px;
+    margin-left: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.navbar-nav{
+    margin-left: 130px;
+    font-size: 20px;
+    margin-right: 28px;
+    gap: 35px;
+}
+.navbar-nav a:hover{
+    color: red;
+    text-decoration: underline;
+}
+.navbar-nav a{
+    margin-left: 0px;
+}
+.btn{
+    background-color: green;
+    color: black;
+}
+.btn:hover{
+    background-color: blue;
+    color: white;
+}
+.ab{
+    margin-top: 25px;
+    margin-left: 25px;
+    margin-bottom: 25px;
+    margin-right: 25px;
+    height: 500px;
+    color: rgb(255, 255, 255);
+}
+.ab h4{
+    margin-top: 70px;
+    margin-left: 35px;
+}
+.ab h1{
+    margin-left: 35px;
+    font-size: 70px;
+}
+.ab p{
+    margin-left: 35px;
+    margin-right: 60px;
+    font-size: 20px;
+}
+@keyframes xyz{
+    0%{border: 2px dashed white;}
+    25%{border: 2px solid red;}
+    50%{border: 2px dotted violet;}
+    75%{border: 2px dashed orange;}
+    100%{border: 2px dotted blue;}
+}
+.ab img{
+    height: 450px;
+    margin-top: 25px;
+    margin-left: 25px;
+    margin-bottom: 25px;
+    margin-right: 25px;
+    animation-name: xyz;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+
+.exp{  
+    margin-top: 50px;
+    margin-bottom: 10px;
+    height: 570px;
+}
+.exp h2{
+    margin-top: 15px;
+    margin-bottom: 8px;
+    margin-left: 30px;
+    color: whitesmoke;
+}
+.card{
+    width: 1200px;
+    height: 240px;
+    margin-left: 45px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.row img{
+    margin-top: 14px;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+.icon i,p{
+    margin-left: 80px;
+    color: whitesmoke;
+    margin-top: 20px;
+}
+.icon p a{
+    color: whitesmoke;
+    text-decoration-line: none;
+    margin-bottom: 40px;
+}
+.icon p:hover{
+    text-decoration-line: underline;
+}
+.card1{
+    width: 363px;
+    height: 200px;
+    margin-left: 45px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+.card-text{
+    color: black;
+    margin-left: 5px;
+}
+.edu{
+    margin-top: 15px;
+}
+.edu h2{
+    color: whitesmoke;
+    margin-left: 30px;
+}
+
+.pr{
+    height: 1370px;
+    margin-top: 40px;
+}
+.card2{
+    background-color: white;
+    width: 1100px;
+    height: 330px;
+    margin-left: 65px;
+}
+
+
+
+
+.cert{
+    margin-top: 30px;
+    height: 400px;
+}
+.card4{
+    height: 300px;
+    margin-left: 75px;
+    margin-right: 75px;
+    margin-top: 40px;
+}
+.card4 img{
+    border: 1px solid black;
+}
+.card-text1{
+    text-align: center;
+    margin-left: 0px;
+    margin-top: 0px;
+    color: black;
+}
+
+
+
+.lang{
+    margin-top: 50px;
+    width: 780px;
+    margin-left: 80px;
+}
+.lang h4{
+    color: whitesmoke;
+}
+.fe{
+    margin-top: 50px;
+    width: 600px;
+    margin-left: 80px;
+}
+.fe h4{
+    color: whitesmoke;
+    font-size: 30px;
+}
+
+.frt h4,i{
+    color: whitesmoke;
+}
+.card3{
+    margin-left: 35px;
+    margin-right: 35px;
+}
+.card3 i{
+    color: brown;
+    font-size: 100px;
+}
+.card3 img{
+    border-radius: 5px;
+    margin-top: 30px;
+}
+.card3 h4{
+    text-align: center;
+}
+.card3 h4 abbr{
+    text-decoration-line: none;
+}
+
+#h h1{
+    font-size: 100px;
+    text-align: center;
+    color: rgb(222, 26, 26);
+    text-decoration-line: underline;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.cont{
+    background-color: yellow;
+    height: 400px;
+    width: 600px;
+    margin-left: 500px;
+    margin-top: 40px;
+}
+.cont form{
+    margin-top: 30px;
+}
+.cont p{
+    font-size: 20px;
+    text-align: right;
+    margin-right: 150px;
+}
+.cont p input{
+    margin-top: 30px;
+    font-size: 15px;
+}
+.a{
+    width: 150px;
+    margin-top: 25px;
+    background-color: green;
+}
+

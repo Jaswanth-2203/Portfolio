@@ -1,0 +1,83 @@
+<html>
+<head></head>
+<body>
+		<table>
+			<form onsubmit="save(event)">
+				<tr>
+			   <td>Enter name</td>
+			   <td><input type="text" id="a" name="username"/></td>
+			</tr>
+			<tr>
+			   <td>Enter Email</td>
+			   <td><input type="email" id="b" name="email"/></td>
+			</tr>
+			<tr>
+			   <td>Enter password</td>
+			   <td><input type="password" id="c" name="password"/></td>
+			</tr>
+            <tr>
+			   <td>Enter mobile</td>
+			   <td><input type="text" id="d" name="mobile"/></td>
+			</tr>
+			<tr>
+				<td>Enter DOB</td>
+				<td><input type="date" name="date"/></td>
+			</tr>
+			<tr>
+				<td>Gender</td>
+				<td><input type="radio" name="gender" value="male"/>:male
+				<input type="radio" name="gender" value="female"/>:female
+				<input type="radio" name="gender" value="others"/>:others
+				</td>
+			</tr>
+            <tr>
+			<td>Course</td>
+			<td>
+				<input type="checkbox" name="course" value="html"/>:Html
+				<input type="checkbox" name="course" value="css"/>:Css
+				<input type="checkbox" name="course" value="javascript"/>:js
+				<input type="checkbox" name="course" value="React js"/>:React js
+				<input type="checkbox" name="course" value="Node js"/>:Node js
+			</td>
+			</tr>
+            <tr>
+				<td>select address</td>
+				<td>
+						<select name="city">
+							<option value="vizag">Vizag</option>
+							<option value="vzm">Vzm</option>
+							<option value="sklm">sklm</option>
+						</select>
+				</td>
+			</tr>
+			<tr>
+				<td>Address</td>
+				<td>
+					<textarea col=8 rows=5 name="address"> </textarea>
+				</td>
+			</tr>
+            <tr>
+			<td colspan=2><input type="submit"/></td>
+			<td></td>
+			</tr>
+            <tr>
+			<td colspan=2><input type="reset"/></td>
+			<td></td>
+			</tr>
+			</form>
+		</table>
+		<script>
+      var obj={}
+			function save(e)
+			{
+				e.preventDefault();
+				formdata =new FormData(e.target)
+				for(data of formdata.entries())
+      {
+        obj[data[0]]=data[1]
+      }
+      console.log(obj)
+    }
+		</script>
+</body>
+</html>
